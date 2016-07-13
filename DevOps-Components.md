@@ -1,0 +1,36 @@
+For each part of the DevOps environment, we will need to figure out which tool to use.
+
+## Collaboration
+
+These tools allow real-time messaging for team collaboration. Some useful features may include: screen sharing, file sharing.
+
+* Slack
+* MatterMost
+
+## Project management
+
+These tools track issues and allow the team to organize them.
+
+* JIRA
+* GitHub Issues
+
+## Source code repository
+
+These tools store source code, maintaining a change history.
+
+* GitHub - this is what we currently use
+* AWS Git repositories
+
+## Continuous Integration (CI) and Continuous Deployment (CD) system
+
+These tools automatically get code from repositories, run any unit tests included in the code, and deploy to various environments (dev, test, production, etc).
+
+* Travis
+* Jenkins
+* Ansible
+
+## Containerization
+
+These tools allow for creation of microservices that can be independently deployed.
+
+* Docker
