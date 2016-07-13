@@ -25,9 +25,11 @@ These tools store source code, maintaining a change history.
 
 These tools automatically get code from repositories, run any unit tests included in the code, and deploy to various environments (dev, test, production, etc).
 
-* Travis
-* Jenkins
-* Ansible
+* [Travis](https://travis-ci.org)
+* [Jenkins](https://jenkins.io)
+* [Ansible](https://www.ansible.com)
+* Puppet
+* Chef
 
 ## Containerization
 
