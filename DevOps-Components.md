@@ -34,3 +34,13 @@ These tools automatically get code from repositories, run any unit tests include
 These tools allow for creation of microservices that can be independently deployed.
 
 * Docker
+
+## Server
+
+These are environments in which apps and containers actually run.
+
+* Cloud.gov
+* Federalist
+* GitHub Pages
+* AWS
+* Many, many others
