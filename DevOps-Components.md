@@ -4,15 +4,15 @@ For each part of the DevOps environment, we will need to figure out which tool t
 
 These tools allow real-time messaging for team collaboration. Some useful features may include: screen sharing, file sharing.
 
-* Slack
-* MatterMost
+* [Slack](https://slack.com/)
+* [MatterMost](http://www.mattermost.org/)
 
 ## Project management
 
 These tools track issues and allow the team to organize them.
 
-* JIRA
-* GitHub Issues
+* [JIRA](https://www.atlassian.com/software/jira?)
+* [GitHub](https://github.com/) Issues
 
 ## Source code repository
 
