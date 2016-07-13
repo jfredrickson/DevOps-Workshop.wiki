@@ -6,3 +6,5 @@ How to set up a DevOps Workshop environment.
 4. Switch to the web server root directory: `cd /var/www/html`
 5. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git .`
 6. Verify that Apache in your EC2 instance is now serving up the test static site by going to http://X.X.X.X/, where X.X.X.X is the IP address of your EC2 instance
+
+Now we have a basic static site server. You can update it from the GitHub repository by logging in to the EC2 instance and doing `cd /var/www/html` then `git pull`.
