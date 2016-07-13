@@ -15,6 +15,16 @@ Now we have a basic static site server. You can update it from the GitHub reposi
 
 ## Containerization
 
-The next step is to containerize the static website so that it can be easily deployed. Start with your EC2 instance from above.
+The next step is to containerize the static website so that it can be easily deployed. Start with your EC2 instance from above. We are going to do things a bit differently in that we are going to use nginx as a web server in a Docker container.
 
-1. Set up Docker (see [AWS user guide](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html))
+1. Open TCP ports 80, 8000-8100 in EC2
+2. SSH into your EC2 instance
+3. Set up Docker (see [AWS user guide](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html) - only follow the instructions in the "Installing Docker" section)
+4. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git`
+5. Go into the directory you just cloned: `cd DevOps-test-static`
+6. Build a Docker image: `docker build -t DevOps-test-static .`
+7. Run a dev container on port 8010: `docker run --name DevOps-test-static-dev -p 8010:80 DevOps-test-static`
+8. Run a test container on port 8020: `docker run --name DevOps-test-static-test -p 8020:80 DevOps-test-static`
+7. Run a prod container on port 80: `docker run --name DevOps-test-static-prod -p 80:80 DevOps-test-static`
+
+TODO: Expand on this by using different Git branches for dev/test/prod.
