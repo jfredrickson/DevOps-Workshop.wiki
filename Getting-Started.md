@@ -1,5 +1,9 @@
 How to set up a DevOps Workshop environment.
 
+## Basic server
+
+These instructions will get you set up with a basic web server that can serve a static website, and you will be able to update the website by doing a `git pull`.
+
 1. Launch an AWS EC2 instance (see [AWS user guide](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html))
 2. SSH into the EC2 instance (see [AWS user guide](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html))
 3. Set up an Apache web server (see [AWS user guide](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html) - follow the instructions in the sections "Prerequisites", "To install and start the LAMP web server on Amazon Linux", and "To set file permissions")
@@ -8,3 +12,9 @@ How to set up a DevOps Workshop environment.
 6. Verify that Apache in your EC2 instance is now serving up the test static site by going to http://X.X.X.X/, where X.X.X.X is the IP address of your EC2 instance
 
 Now we have a basic static site server. You can update it from the GitHub repository by logging in to the EC2 instance and doing `cd /var/www/html` then `git pull`.
+
+## Containerization
+
+The next step is to containerize the static website so that it can be easily deployed. Start with your EC2 instance from above.
+
+1. Set up Docker (see [AWS user guide](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html))
