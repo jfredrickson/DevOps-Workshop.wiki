@@ -22,9 +22,9 @@ The next step is to containerize the static website so that it can be easily dep
 3. Set up Docker (see [AWS user guide](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html) - only follow the instructions in the "Installing Docker" section)
 4. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git`
 5. Go into the directory you just cloned: `cd DevOps-test-static`
-6. Build a Docker image: `docker build -t DevOps-test-static .`
-7. Run a dev container on port 8010: `docker run --name DevOps-test-static-dev -p 8010:80 DevOps-test-static`
-8. Run a test container on port 8020: `docker run --name DevOps-test-static-test -p 8020:80 DevOps-test-static`
-7. Run a prod container on port 80: `docker run --name DevOps-test-static-prod -p 80:80 DevOps-test-static`
+6. Build a Docker image: `docker build -t devops-test-static .`
+7. Run a dev container on port 8010: `docker run --name devops-test-static-dev -p 8010:80 devops-test-static`
+8. Run a test container on port 8020: `docker run --name devops-test-static-test -p 8020:80 devops-test-static`
+7. Run a prod container on port 80: `docker run --name devops-test-static-prod -p 80:80 devops-test-static`
 
 TODO: Expand on this by using different Git branches for dev/test/prod.
