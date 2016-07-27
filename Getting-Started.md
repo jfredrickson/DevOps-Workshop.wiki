@@ -27,30 +27,23 @@ The next step is to containerize the static website so that it can be easily dep
 
 First, log in to to your EC2 instance.
 
+1. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git`
+2. Go into the directory you just cloned: `cd DevOps-test-static`
+
 #### Development
 
-1. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git devops-dev`
-2. Go into the directory you just cloned: `cd devops-dev`
-3. Build a Docker image: `docker build -t devops-test-static-dev .`
-4. Run a dev container on port 8010: `docker run --name devops-test-static-dev -p 8010:80 -d devops-test-static-dev`
+1. Build a Docker image: `docker build -f Dockerfile.dev -t devops-test-static-dev .`
+2. Run a dev container on port 8010: `docker run --name devops-test-static-dev -p 8010:80 -d devops-test-static-dev`
 
 #### Test
 
-1. Go back to your EC2 home directory: `cd`
-2. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git devops-test`
-3. Go into the directory you just cloned: `cd devops-test`
-4. Check out the test branch: `git checkout test`
-5. Build a Docker image: `docker build -t devops-test-static-test .`
-6. Run a test container on port 8020: `docker run --name devops-test-static-test -p 8020:80 -d devops-test-static-test`
+1. Build a Docker image: `docker build -f Dockerfile.test -t devops-test-static-test .`
+2. Run a test container on port 8020: `docker run --name devops-test-static-test -p 8020:80 -d devops-test-static-test`
 
 #### Production
 
-1. Go back to your EC2 home directory: `cd`
-2. Clone the static site repository: `git clone https://github.com/jfredrickson5/DevOps-test-static.git devops-prod`
-3. Go into the directory you just cloned: `cd devops-prod`
-4. Check out the test branch: `git checkout production`
-5. Build a Docker image: `docker build -t devops-test-static-prod .`
-6. Run a prod container on port 80: `docker run --name devops-test-static-prod -p 80:80 -d devops-test-static-prod`
+1. Build a Docker image: `docker build -t devops-test-static-prod .`
+2. Run a prod container on port 80: `docker run --name devops-test-static-prod -p 80:80 -d devops-test-static-prod`
 
 At this point, on your EC2 instance, you will have:
 * A dev environment running on port 8010 (http://YOUR_EC2_IP_ADDRESS:8010/)
